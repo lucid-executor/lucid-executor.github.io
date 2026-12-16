@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lucid Executor | Windows Roblox Executor with Script Hub and Multi-Client Support</title>
+
+<meta name="description" content="Lucid Executor is a Windows Roblox scripting application featuring multi-client execution, a script hub, saved scripts, a decompiler, console output, and license management.">
+
+<meta name="keywords" content="Lucid Executor, Lucid Roblox Executor, Lucid Script Hub, Roblox Multi Client Executor, Windows Luau Executor, Lucid Download">
+
+<meta name="robots" content="index, follow">
+<meta name="author" content="Lucid Executor">
+<meta name="theme-color" content="#050816">
+<meta name="google-site-verification" content="vvsUB1d8eTWeiZpattI-kX8cWSgs_U5B8dqjaX50AxM" />
+
+<link rel="canonical" href="https://lucid-executor.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lucid Executor Download for Windows">
+<meta property="og:description" content="Explore Lucid Executor for Windows, including its script hub, multi-client workflow, saved scripts, decompiler, console, and licensing features.">
+<meta property="og:url" content="https://lucid-executor.github.io/">
+<meta property="og:image" content="https://lucid-executor.github.io/preview.jpg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lucid Executor Download">
+<meta name="twitter:description" content="Explore Lucid Executor for Windows, including its script hub, multi-client workflow, saved scripts, decompiler, console, and licensing features.">
+<meta name="twitter:image" content="https://lucid-executor.github.io/preview.jpg">
+
+<!-- Schema -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareApplication",
+  "name":"Lucid Executor",
+  "applicationCategory":"DeveloperApplication",
+  "operatingSystem":"Windows 10, Windows 11",
+  "description":"Lucid Executor is a Windows Roblox scripting application featuring multi-client execution, a script hub, saved scripts, a decompiler, console output, and license management.",
+  "offers":{
+    "@type":"Offer",
+    "price":"0",
+    "priceCurrency":"USD"
+  },
+  "url":"https://lucid-executor.github.io/"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:#050816;
+  color:#ffffff;
+  overflow-x:hidden;
+  line-height:1.8;
+}
+
+body::before{
+  content:'';
+  position:fixed;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle,#c084fc35,transparent 70%);
+  top:-250px;
+  left:-250px;
+  z-index:-1;
+}
+
+body::after{
+  content:'';
+  position:fixed;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle,#9333ea35,transparent 70%);
+  bottom:-250px;
+  right:-250px;
+  z-index:-1;
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+header{
+  position:sticky;
+  top:0;
+  z-index:999;
+  backdrop-filter:blur(18px);
+  background:rgba(5,8,22,.8);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 0;
+}
+
+.logo{
+  font-size:1.8rem;
+  font-weight:900;
+  background:linear-gradient(to right,#e9d5ff,#ec4899);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:28px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#dbeafe;
+  font-weight:500;
+  transition:.3s;
+}
+
+.nav-links a:hover{
+  color:#ffffff;
+}
+
+.download-btn{
+  background:linear-gradient(135deg,#c084fc,#9333ea);
+  padding:14px 24px;
+  border-radius:14px;
+  color:#fff !important;
+  font-weight:700;
+  box-shadow:0 10px 30px rgba(192,132,252,.35);
+}
+
+.hero{
+  min-height:95vh;
+  display:flex;
+  align-items:center;
+  text-align:center;
+  padding:100px 0;
+}
+
+.hero h1{
+  font-size:4.8rem;
+  line-height:1.05;
+  margin-bottom:25px;
+  font-weight:900;
+}
+
+.gradient{
+  background:linear-gradient(to right,#e9d5ff,#ec4899);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+  max-width:950px;
+  margin:auto;
+  color:#cbd5e1;
+  font-size:1.15rem;
+}
+
+.hero-buttons{
+  margin-top:40px;
+  display:flex;
+  gap:18px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:18px 32px;
+  border-radius:18px;
+  text-decoration:none;
+  font-weight:800;
+  transition:.3s;
+}
+
+.primary{
+  background:linear-gradient(135deg,#c084fc,#9333ea);
+  color:#fff;
+  box-shadow:0 20px 40px rgba(192,132,252,.35);
+}
+
+.secondary{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.08);
+  color:#fff;
+}
+
+.btn:hover{
+  transform:translateY(-4px);
+}
+
+.stats{
+  margin-top:70px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.stat-card{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:24px;
+  padding:35px;
+  backdrop-filter:blur(12px);
+  transition:.3s;
+}
+
+.stat-card:hover{
+  transform:translateY(-5px);
+  border-color:#c084fc;
+}
+
+.stat-card h3{
+  font-size:2rem;
+  margin-bottom:10px;
+}
+
+section{
+  padding:100px 0;
+}
+
+.section-title{
+  text-align:center;
+  font-size:2.8rem;
+  margin-bottom:20px;
+  font-weight:900;
+}
+
+.section-sub{
+  text-align:center;
+  color:#cbd5e1;
+  max-width:900px;
+  margin:auto auto 60px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:24px;
+}
+
+.feature{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:24px;
+  padding:35px;
+  transition:.3s;
+}
+
+.feature:hover{
+  transform:translateY(-5px);
+  border-color:#9333ea;
+}
+
+.feature h3{
+  margin-bottom:18px;
+  font-size:1.35rem;
+}
+
+.feature p{
+  color:#cbd5e1;
+}
+
+.steps{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:24px;
+}
+
+.step{
+  position:relative;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:24px;
+  padding:35px;
+}
+
+.step span{
+  position:absolute;
+  top:15px;
+  right:20px;
+  font-size:3rem;
+  font-weight:900;
+  color:#ffffff12;
+}
+
+.faq{
+  max-width:900px;
+  margin:auto;
+}
+
+.faq-item{
+  margin-bottom:18px;
+  border-radius:18px;
+  overflow:hidden;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+}
+
+.faq-question{
+  padding:24px;
+  cursor:pointer;
+  font-weight:700;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.faq-answer{
+  max-height:0;
+  overflow:hidden;
+  transition:.4s;
+  padding:0 24px;
+  color:#cbd5e1;
+}
+
+.faq-item.active .faq-answer{
+  max-height:300px;
+  padding:0 24px 24px;
+}
+
+footer{
+  padding:50px 0;
+  border-top:1px solid rgba(255,255,255,.08);
+  text-align:center;
+  color:#94a3b8;
+}
+
+.sticky-download{
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  z-index:999;
+}
+
+.sticky-download a{
+  text-decoration:none;
+  color:#fff;
+  font-weight:800;
+  padding:18px 28px;
+  border-radius:18px;
+  background:linear-gradient(135deg,#c084fc,#9333ea);
+  display:inline-block;
+  box-shadow:0 15px 40px rgba(192,132,252,.35);
+  animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.05);}
+  100%{transform:scale(1);}
+}
+
+@media(max-width:768px){
+
+  .hero h1{
+    font-size:3rem;
+  }
+
+  .nav-links{
+    display:none;
+  }
+
+  .section-title{
+    font-size:2rem;
+  }
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">
+Lucid Executor
+</div>
+
+<div class="nav-links">
+
+<a href="#features">Features</a>
+<a href="#install">Install</a>
+<a href="#faq">FAQ</a>
+
+<a href="https://drive.proton.me/urls/C4MEG2PWYR#AsLG5ik3ITSm">
+Download
+</a>
+
+</div>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="container">
+
+<h1>
+Download <span class="gradient">Lucid Executor</span><br>
+For Windows
+</h1>
+
+<p>Lucid is a Windows Roblox scripting application whose official website describes multi-client execution, saved scripts, game history, a script hub, decompilation, drawing, and a shared console. It also includes license management features. Check the official site for current versions, pricing, and requirements.</p>
+
+<div class="hero-buttons">
+
+<a href="https://drive.proton.me/urls/C4MEG2PWYR#AsLG5ik3ITSm" class="btn primary">
+Download Lucid Executor
+</a>
+
+<a href="#features" class="btn secondary">
+Explore Features
+</a>
+
+</div>
+
+<div class="stats">
+
+<div class="stat-card">
+<h3>Multi-Client</h3>
+<p>Select clients for script execution</p>
+</div>
+
+<div class="stat-card">
+<h3>Script Hub</h3>
+<p>Search scripts by game</p>
+</div>
+
+<div class="stat-card">
+<h3>Decompiler</h3>
+<p>Inspect script contents</p>
+</div>
+
+<div class="stat-card">
+<h3>Windows</h3>
+<p>Windows desktop application</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="features">
+
+<div class="container">
+
+<h2 class="section-title">Lucid Executor Features</h2>
+
+<p class="section-sub">Lucid combines client management and script organization in one interface. Its official product site describes tools for selecting clients, searching a script hub, reviewing console output, and managing a license.</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Multi-Client Execution</h3>
+
+<p>Lucid describes selecting one or more connected clients and running a script across the selected clients while leaving other clients untouched.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Script Hub Search</h3>
+
+<p>The official site describes a searchable script hub with filters such as verified and keyless, organized by game.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Saved Scripts & History</h3>
+
+<p>Lucid keeps game history, saved scripts, and execution settings together for use across sessions.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Decompiler & Drawing</h3>
+
+<p>The listed scripting tools include a decompiler for inspection and a drawing library for on-screen overlays.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Shared Console</h3>
+
+<p>Lucid’s console collects output from connected clients and highlights warnings and errors with references to relevant lines.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>License Management</h3>
+
+<p>The application includes license information and account controls such as viewing remaining time, copying a key, and managing renewals.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">What Is Lucid Executor?</h2>
+
+<p class="section-sub">Lucid is a Windows Roblox scripting application focused on managing multiple clients and organizing scripts. The official site lists a script hub, saved scripts, a decompiler, drawing tools, console output, and an in-app license area.</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Windows Application</h3>
+
+<p>Lucid is presented as a desktop Roblox scripting tool. Consult the official site for current Windows requirements.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Multiple Clients</h3>
+
+<p>The client picker lets users choose which connected Roblox clients are included in a script run.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Script Organization</h3>
+
+<p>Game history, saved scripts, and execution settings are grouped together within the application.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="install">
+
+<div class="container">
+
+<h2 class="section-title">How To Install Lucid Executor</h2>
+
+<p class="section-sub">Use the official Lucid website for current downloads, licensing, and setup documentation. The general steps below do not replace the developer’s instructions.</p>
+
+<div class="steps">
+
+<div class="step">
+
+<span>1</span>
+
+<h3>Visit The Official Website</h3>
+
+<p>Review Lucid’s current product information, subscription terms, and system requirements.</p>
+
+</div>
+
+<div class="step">
+
+<span>2</span>
+
+<h3>Confirm Your License</h3>
+
+<p>Check the current licensing and device rules before purchasing or activating access.</p>
+
+</div>
+
+<div class="step">
+
+<span>3</span>
+
+<h3>Verify The Application</h3>
+
+<p>Download through the official distribution channel and verify the package before opening it.</p>
+
+</div>
+
+<div class="step">
+
+<span>4</span>
+
+<h3>Consult Setup Guidance</h3>
+
+<p>Follow the current instructions from Lucid for signing in, connecting clients, and using the application.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">Why Users Choose Lucid Executor</h2>
+
+<p class="section-sub">Lucid’s published workflow centers on multiple client selection, script discovery, saved scripts, and consolidated console output. Review current product information to confirm which features are available in the latest version.</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Client Selection</h3>
+
+<p>Choose which connected clients are included in a script run from the application’s client picker.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Built-In Script Hub</h3>
+
+<p>The official site describes searching scripts by game and filtering results by verification and keyless status.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Centralized Console</h3>
+
+<p>Output from connected clients is collected in one console, with warnings and errors linked to relevant lines.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">Common Lucid Executor Considerations</h2>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Subscription & License</h3>
+
+<p>Lucid uses a license model. Check the official website for current pricing, renewal, and device-reset terms.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Antivirus Warnings</h3>
+
+<p>Applications that interact with game processes can trigger security software. Verify downloads rather than ignoring warnings.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Compatibility Changes</h3>
+
+<p>Roblox updates can affect third-party tools. Check official release information before assuming compatibility.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">Is Lucid Executor Safe?</h2>
+
+<p class="section-sub">Lucid is a third-party Roblox scripting application, not an official Roblox product. Use official distribution channels, inspect scripts before running them, and understand that third-party executor use can result in account moderation.</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Official Distribution</h3>
+
+<p>Download Lucid only from the official website or channels linked by its developer.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Review Script Sources</h3>
+
+<p>A script hub or verification label does not remove all risk. Check the source and behavior of scripts before use.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Account Risk</h3>
+
+<p>Third-party executors may violate Roblox Terms of Use. No third-party tool can guarantee that an account will avoid moderation.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="faq">
+
+<div class="container">
+
+<h2 class="section-title">Frequently Asked Questions</h2>
+
+<div class="faq">
+
+<div class="faq-item">
+
+<div class="faq-question">Is Lucid Executor free?
+<span>+</span></div>
+
+<div class="faq-answer">Lucid uses a license model. Visit its official website for current pricing and available subscription options.</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">Does Lucid support multiple clients?
+<span>+</span></div>
+
+<div class="faq-answer">Yes. The official site describes selecting multiple connected clients and running scripts on the selected clients.</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">Does Lucid include a script hub?
+<span>+</span></div>
+
+<div class="faq-answer">The official product page lists a searchable script hub with game-based search and filters.</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">Where can I manage my Lucid license?
+<span>+</span></div>
+
+<div class="faq-answer">Lucid describes an in-app license area for viewing license information and managing supported account actions.</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">Disclaimer</h2>
+
+<div class="feature" style="max-width:1000px;margin:auto;">
+
+<p>Lucid is an independent third-party Roblox scripting utility. This website is not affiliated with, endorsed by, or associated with Roblox Corporation or the developers of Lucid.</p>
+
+<br>
+
+<p>Roblox is a registered trademark of Roblox Corporation. Users are solely responsible for how they use Lucid and any scripts used with the software. Third-party tools may violate Roblox's Terms of Use.</p>
+
+<br>
+
+<p>Downloading files from unofficial or modified sources may expose users to security risks. Always verify downloads through official channels.</p>
+
+<br>
+
+<p>The information provided on this website is for informational purposes only. Compatibility, functionality, licensing, and availability may change without notice.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container">
+
+<p>© 2026 Lucid Executor. All Rights Reserved.</p>
+
+</div>
+
+</footer>
+
+<div class="sticky-download">
+
+<a href="https://drive.proton.me/urls/C4MEG2PWYR#AsLG5ik3ITSm">
+Download Lucid
+</a>
+
+</div>
+
+<script>
+
+const faqItems = document.querySelectorAll('.faq-item');
+
+faqItems.forEach(item => {
+
+item.addEventListener('click', () => {
+
+item.classList.toggle('active');
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
